@@ -452,45 +452,6 @@ The release manifest records the result of each gate, split counts, total export
 
 A release is marked as passing only when all quality gates are satisfied.
 
-## Project Structure
-
-The main project components are organized by pipeline responsibility.
-
-```text
-Sign-To-Text-AI-Data-Platform/
-│
-├── Data/
-│   ├── raw/
-│   │   ├── mnist/
-│   │   └── arsl/
-│   │
-│   ├── quarantine/
-│   ├── staging/
-│   │   └── conformed/
-│   ├── warehouse/
-│   └── exports/
-│
-├── src/
-│   ├── ingest/
-│   │   ├── inspect_raw.py
-│   │   └── validate_sources.py
-│   │
-│   ├── transform/
-│   │   └── build_staging.py
-│   │
-│   ├── warehouse/
-│   │   └── load_warehouse.py
-│   │
-│   └── export/
-│       └── export_dataset.py
-│
-├── sql/
-│   └── ddl/
-│       └── 001_star_schema.sql
-│
-├── README.md
-└── requirements.txt
-```
 
 ## Project Scope
 
