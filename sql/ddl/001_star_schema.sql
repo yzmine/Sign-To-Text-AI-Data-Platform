@@ -1,4 +1,4 @@
--- Stage 4: Star Schema, Lineage, and Dataset Statistics
+
 
 CREATE TABLE IF NOT EXISTS dim_data_source (
     source_key      SERIAL PRIMARY KEY,
